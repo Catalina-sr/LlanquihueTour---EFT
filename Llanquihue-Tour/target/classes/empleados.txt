@@ -1,0 +1,4 @@
+Nombre;Fecha de Nacimiento;RUT;Calle;Número;Comuna;Región;ID;Cargo
+Catalina Soto Repol;29-04-1999;20.164.137-3;Los Alerces;150;Puerto Varas;Los Lagos;6;Programadora
+Francisca Morales Díaz;15-07-1998;19.876.543-0;Los Notros;245;Llanquihue;Los Lagos;7;Administrativa
+Sebastián Rojas Pérez;11-02-1995;18.765.432-7;Los Copihues;320;Puerto Montt;Los Lagos;8;Recepcionista

@@ -1,0 +1,4 @@
+Nombre;Fecha de Nacimiento;RUT;Calle;Número;Comuna;Región;ID;Idiomas;Especialidad
+Matías Ferreira Osorio;10-11-1989;17.456.876-6;San Francisco;325;Llanquihue;Los Lagos;48;Español, Inglés y Francés;Turismo de naturaleza
+Daniela Castro Ruiz;22-05-1994;18.345.678-4;Los Lagos;210;Puerto Varas;Los Lagos;49;Español e Inglés;Turismo cultural
+Felipe Vargas Soto;14-08-1991;17.987.654-K;O'Higgins;180;Frutillar;Los Lagos;50;Español y Alemán;Turismo aventura

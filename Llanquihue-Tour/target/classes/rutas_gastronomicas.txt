@@ -1,0 +1,4 @@
+Nombre;Precio;Duracion;Numero de paradas
+Ruta del Kuchen y Café de grano;35000;3.5;5
+Del Campo a la Mesa;28990;4.0;4
+Sabores del Sur: Tradición y Cocina Local;32000;3.0;4

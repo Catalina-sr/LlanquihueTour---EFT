@@ -1,0 +1,4 @@
+Patente;Marca;Modelo;Capacidad
+KLPR-25;Mercedes-Benz;Sprinter;15
+JHGT-48;Hyundai;H-1;8
+BCDF-63;Toyota;Hiace;12

@@ -1,0 +1,4 @@
+Nombre;Precio;Duracion;Tipo de embarcacion
+Travesía a los Volcanes;20000;2.5;Catamarán
+Navegación por la Bahía de Puerto Varas;15000;1.0;Lancha
+Atardecer en el Lago Llanquihue;25000;2.0;Catamarán

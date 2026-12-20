@@ -1,0 +1,4 @@
+Nombre;Fecha de Nacimiento;RUT;Calle;Número;Comuna;Región;ID;Empresa;Servicio ofrecido
+Javiera Vega Peña;18-09-1999;20.145.789-0;Colón;450;Llanquihue;Los Lagos;96;Transportes Lagos del Sur;Traslado de turistas
+Andrés Muñoz Díaz;12-03-1987;16.543.210-K;San Martín;520;Puerto Varas;Los Lagos;97;Sur Turismo;Excursiones y transporte
+Camila Torres Rivas;27-10-1993;18.654.321-1;Arturo Prat;310;Puerto Montt;Los Lagos;98;Lagos Travel;Organización de actividades turísticas

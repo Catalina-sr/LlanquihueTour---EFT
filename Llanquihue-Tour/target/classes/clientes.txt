@@ -1,0 +1,4 @@
+Nombre;Fecha de Nacimiento;RUT;Calle;Número;Comuna;Región;Teléfono;Correo;Nacionalidad;Contacto Emergencia;Relación
+Cristian Soto Repol;25-12-1990;18.123.456-3;Avenida Grecia;8215;Peñalolén;Metropolitana;+569 87456985;cristian.sr@gmail.com;Chileno;+569 87456985;Esposa
+Valentina Pérez Muñoz;18-06-1997;20.345.678-6;Los Carrera;450;Puerto Varas;Los Lagos;+569 76543210;valentina.pm@gmail.com;Chilena;+569 87654321;Madre
+Diego Fernández Silva;03-09-1992;16.789.234-5;Avenida Alemania;120;Puerto Montt;Los Lagos;+569 91234567;diego.fs@gmail.com;Chileno;+569 98765432;Hermano

@@ -1,0 +1,4 @@
+Nombre;Precio;Duracion;Lugar
+Cultura y Tradiciones del Sur;18000;2.5;Llanquihue
+Historia y Arquitectura de Frutillar;22000;3.0;Frutillar
+Patrimonio Alemán de Puerto Varas;20000;2.0;Puerto Varas
